@@ -1,13 +1,5 @@
 # Lab: Binary Trees – Depth and Ancestors
 
-**Lab GitHub Repo**: 
-```bash
-git clone git@github.com:a-gbatie/binary-tree-lab.git
-cd binary-tree-lab
-```
-
----
-
 ## Overview
 
 In this lab, you'll implement two classic binary tree problems commonly seen in technical interviews and real-world applications:
@@ -65,7 +57,7 @@ This file contains unit tests to validate your implementations. You do not need 
 
 1. **Fork and Clone**
    ```bash
-   git clone https://github.com/your-org/binary-tree-lab.git
+   git clone git@github.com:a-gbatie/binary-tree-lab.git
    cd binary-tree-lab
 
 ## Open and Run
