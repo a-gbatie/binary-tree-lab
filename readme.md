@@ -1,6 +1,10 @@
 # Lab: Binary Trees – Depth and Ancestors
 
-**Lab GitHub Repo**: [Binary Tree Lab](https://github.com/learn-co-curriculum/binary-tree-lab)
+**Lab GitHub Repo**: 
+```bash
+git clone git@github.com:a-gbatie/binary-tree-lab.git
+cd binary-tree-lab
+```
 
 ---
 
@@ -124,6 +128,10 @@ Make sure all tests pass before submission.
    - Push to your feature branch.
    - Open a Pull Request (PR).
    - Merge to `main` after review.
+
+### Screenshot of Completed Tests
+
+![alt text](image.png)
 
 ---
 
